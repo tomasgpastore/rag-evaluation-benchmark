@@ -1,0 +1,2078 @@
+{
+  "mode": "rag",
+  "model": "gpt-5-mini",
+  "started_at": "2025-11-25T04:04:59.723345",
+  "completed": true,
+  "questions": [
+    {
+      "id": "quiz1_q1",
+      "question": "Which of the following is NOT a main concern of cybersecurity?",
+      "multi_select": false,
+      "predicted": [
+        4
+      ],
+      "actual": [
+        4
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.098099946975708,
+      "tokens": 2192,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q2",
+      "question": "What is the difference between Symmetric and Asymmetric cryptography?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.8630857467651367,
+      "tokens": 2356,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q3",
+      "question": "Which of the following best describes the difference between a true random and pseudo-random number generator?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.596780776977539,
+      "tokens": 2743,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q4",
+      "question": "Which of the following is NOT a primary concern of cryptographic services?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.2402467727661133,
+      "tokens": 2355,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q5",
+      "question": "What is the bit length of the decimal integer 120?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 8.57643175125122,
+      "tokens": 3451,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q6",
+      "question": "Which of the following is NOT a reason to use PRNGs over TRNGs?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.482053756713867,
+      "tokens": 3324,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q7",
+      "question": "Which is NOT a valid measure of the quality of randomness of a generated number?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.7702159881591797,
+      "tokens": 2625,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q8",
+      "question": "How secure is a One-Time-Pad encryption?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.7585859298706055,
+      "tokens": 2535,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q9",
+      "question": "Which is a requirement for keys to a One-Time-Pad encryption/decryption?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 8.047851085662842,
+      "tokens": 2514,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q10",
+      "question": "What is the probability of an adversary guessing the output of a PRNG with a security parameter k=4?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.9722330570220947,
+      "tokens": 2939,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q11",
+      "question": "Why is a salt typically added to a password before hashing it?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.3251030445098877,
+      "tokens": 2990,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q12",
+      "question": "Which of the following terms are not equivalent to the rest?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 6.70045018196106,
+      "tokens": 3344,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q13",
+      "question": "What is the difference between Strong collision resistance and Weak collision resistance?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 6.217588901519775,
+      "tokens": 3158,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q14",
+      "question": "Given a digest bit length of 1024, what is the best possible security parameter of this hashing function?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.5345938205718994,
+      "tokens": 3309,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q15",
+      "question": "Weak and Strong collision resistance are also otherwise known as:",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.4685628414154053,
+      "tokens": 2709,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q16",
+      "question": "How does the birthday paradox affect the security of cryptographic hash functions?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.751638174057007,
+      "tokens": 3744,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q17",
+      "question": "Given a hashing function H(M)=D which produces a digest D from message M, how do you incorporate hashing with a secret key into this function?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.4064042568206787,
+      "tokens": 3240,
+      "correct": true
+    },
+    {
+      "id": "quiz1_q18",
+      "question": "In challenge-response protocol, how does Bob verify that the message Alice sent is authentic?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.253178834915161,
+      "tokens": 2983,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q1",
+      "question": "Given the function gcd(a,b) that uses Euclid\u2019s algorithm to give the greatest common divisor of a and b, what scenario of a and b gives the worst runtime for gcd(a,b)?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.901154041290283,
+      "tokens": 3796,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q2",
+      "question": "Extended Euclid\u2019s Algorithm not only computes gcd(a,b) but also integers x and y such that:",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.5446579456329346,
+      "tokens": 3387,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q3",
+      "question": "If gcd(a,b) \u2260 1, what does this say about the relationship between a and b?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 5.958704233169556,
+      "tokens": 3649,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q4",
+      "question": "If a group has at least one element that generates all the elements of the group, that group is classified as a:",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.8763618469238281,
+      "tokens": 3155,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q5",
+      "question": "\u03d5(125) =",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.755676746368408,
+      "tokens": 3562,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q6",
+      "question": "In cryptography, what is a permutation e.g. of a message?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.7940821647644043,
+      "tokens": 2739,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q7",
+      "question": "Consider the Caesar cipher, where each letter in a message is replaced by the letter some fixed number of positions down the alphabet. This is a simplification of the Affine cipher (c = a*x+b (mod n)) where:",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.4326510429382324,
+      "tokens": 2963,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q8",
+      "question": "What is the greatest common divisor of 25 and 0?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.9175028800964355,
+      "tokens": 3170,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q9",
+      "question": "A closed group under an operation in algebra means that:",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.7147819995880127,
+      "tokens": 2944,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q10",
+      "question": "What is the time complexity of the Square-and-Multiply algorithm for modular exponentiation, where n is the bit length of the exponent?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 5.064141035079956,
+      "tokens": 3805,
+      "correct": true,
+      "rerun": true
+    },
+    {
+      "id": "quiz2_q11",
+      "question": "What is the order of a group consisting of the elements 1, 5, 9, 13, 17?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.9105160236358643,
+      "tokens": 3045,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q12",
+      "question": "Which of the following is not the equivalent of the others?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.774794816970825,
+      "tokens": 2855,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q13",
+      "question": "What is the order of 3 in a group of integers modulo 8?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.20949387550354,
+      "tokens": 3332,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q14",
+      "question": "Which of the following is a primitive root of modulo 17?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 7.232622861862183,
+      "tokens": 3464,
+      "correct": true,
+      "rerun": true
+    },
+    {
+      "id": "quiz2_q15",
+      "question": "Which of the following does not HAVE to be true for an element a to be a generator of a group of integers modulo n?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 20.57040309906006,
+      "tokens": 4728,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q16",
+      "question": "Let a and n be positive integers such that gcd(a,n)=1. Euler\u2019s theorem thus states which of the following?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.1493051052093506,
+      "tokens": 3857,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q17",
+      "question": "What best describes a \"hard\" DLP problem in terms of DL-advantage?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.6770238876342773,
+      "tokens": 2838,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q18",
+      "question": "The counterpart of a Sophie-Germain prime is called:",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.173600673675537,
+      "tokens": 3357,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q19",
+      "question": "In the Discrete Logarithm Problem, of the equivalence R \u2261 \u03b1^r (mod p), the \"problem\" you are trying to solve for is:",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.1441898345947266,
+      "tokens": 3871,
+      "correct": true
+    },
+    {
+      "id": "quiz2_q20",
+      "question": "Why is the Discrete Logarithm Problem (DLP) widely used in cryptography?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.7703568935394287,
+      "tokens": 3233,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q1",
+      "question": "Unlike symmetric key cryptography, public key cryptography (PKC) permits scalable and authenticated key distribution without assuming central key processing.",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        1
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 4.837339878082275,
+      "tokens": 3176,
+      "correct": false
+    },
+    {
+      "id": "quiz3_q2",
+      "question": "The prevention of man-in-middle-attack requires (at minimum) which of the following security measures/tools:",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 7.2208356857299805,
+      "tokens": 2546,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q3",
+      "question": "In Elgamal encryption, the component y1 serves as:",
+      "multi_select": false,
+      "predicted": [
+        4
+      ],
+      "actual": [
+        3
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 2.5959601402282715,
+      "tokens": 3243,
+      "correct": false
+    },
+    {
+      "id": "quiz3_q4",
+      "question": "Assume there are 48 students in the classroom. We want each student to derive a pairwise DH key with each other. Assuming one key exchange takes 2 msec and exchange operations are performed sequentially, what is the total time (in terms of msec) required to complete the key exchange?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 5.232362985610962,
+      "tokens": 3009,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q5",
+      "question": "In Elgamal decryption, the step involving private key multiplying inverse acts as an extension of:",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.781317949295044,
+      "tokens": 3017,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q6",
+      "question": "Step 2 in the Schnorr signature is most similar to:",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 6.417320966720581,
+      "tokens": 3994,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q7",
+      "question": "Step 3 in the Schnorr signature is most similar to:",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        3
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 4.1701061725616455,
+      "tokens": 3939,
+      "correct": false
+    },
+    {
+      "id": "quiz3_q8",
+      "question": "The variable in Step 1 in the Schnorr signature acts most closely among the given alternatives as:",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        1
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 10.824225187301636,
+      "tokens": 4170,
+      "correct": false
+    },
+    {
+      "id": "quiz3_q9",
+      "question": "Which of the following is the most important feature that ensures Schnorr\u2019s verification equation holds:",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 8.012016773223877,
+      "tokens": 3269,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q10",
+      "question": "Which one of the following is the main differentiating point between DSA and Schnorr signatures?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        2
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 8.374676942825317,
+      "tokens": 2717,
+      "correct": false
+    },
+    {
+      "id": "quiz3_q11",
+      "question": "What is the primary function of a signcryption scheme?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.2596681118011475,
+      "tokens": 2424,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q12",
+      "question": "What is the main advantage of signcryption over a traditional 'Sign-then-Encrypt' approach?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.384059190750122,
+      "tokens": 2480,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q13",
+      "question": "To signcrypt a message intended for a recipient, what keys must the sender use?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.864577054977417,
+      "tokens": 2325,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q14",
+      "question": "To verify and decrypt (unsigncrypt) a message, what keys must the recipient use?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.240617036819458,
+      "tokens": 2438,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q15",
+      "question": "Which of the following security services is the primary goal of signcryption?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.3841359615325928,
+      "tokens": 2193,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q16",
+      "question": "The efficiency gains in signcryption schemes are primarily achieved by:",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.960076093673706,
+      "tokens": 2488,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q17",
+      "question": "The security of many practical signcryption schemes is based on the difficulty of what underlying problem?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.0854949951171875,
+      "tokens": 2688,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q18",
+      "question": "What does 'unforgeability' mean in the context of signcryption?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.2583212852478027,
+      "tokens": 2743,
+      "correct": true
+    },
+    {
+      "id": "quiz3_q19",
+      "question": "Why is signcryption particularly well-suited for resource-constrained environments like IoT devices or smart cards?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.6135039329528809,
+      "tokens": 2645,
+      "correct": true
+    },
+    {
+      "id": "quiz4_q1",
+      "question": "What is the bit-security of SHA-256 against quantum computers (considering preimage resistance)?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.698657989501953,
+      "tokens": 2760,
+      "correct": true
+    },
+    {
+      "id": "quiz4_q2",
+      "question": "Which one is not correct about lattice-based cryptography?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 7.488374948501587,
+      "tokens": 2992,
+      "correct": true
+    },
+    {
+      "id": "quiz4_q3",
+      "question": "Verifying a complete grid in Sudoku is in which complexity class:",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 5.510034084320068,
+      "tokens": 3377,
+      "correct": true
+    },
+    {
+      "id": "quiz4_q4",
+      "question": "If P=NP, all standard cryptographic schemes break.",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.048394203186035,
+      "tokens": 2724,
+      "correct": true
+    },
+    {
+      "id": "quiz4_q5",
+      "question": "Each lattice has only one unique basis.",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.9010968208312988,
+      "tokens": 2932,
+      "correct": true
+    },
+    {
+      "id": "quiz4_q6",
+      "question": "Given a fixed lattice dimension, choose the correct answer:",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.112919092178345,
+      "tokens": 3163,
+      "correct": true
+    },
+    {
+      "id": "quiz5_q1",
+      "question": "Which conventional digital signature schemes are broken by Shor\u2019s quantum algorithm?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.9051709175109863,
+      "tokens": 3257,
+      "correct": true
+    },
+    {
+      "id": "quiz5_q2",
+      "question": "Which of the following is a stateless hash-based signature scheme standardized by NIST?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.705003023147583,
+      "tokens": 2821,
+      "correct": true
+    },
+    {
+      "id": "quiz5_q3",
+      "question": "What is a key drawback of Lamport\u2019s One-Time Signature (OTS)?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.804927110671997,
+      "tokens": 3587,
+      "correct": true
+    },
+    {
+      "id": "quiz5_q4",
+      "question": "What cryptographic property do hash-based signatures primarily rely on?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.7183811664581299,
+      "tokens": 2527,
+      "correct": true
+    },
+    {
+      "id": "quiz5_q5",
+      "question": "What is the purpose of using a Merkle Tree in hash-based signatures?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.024111032485962,
+      "tokens": 2715,
+      "correct": true
+    },
+    {
+      "id": "quiz5_q6",
+      "question": "What problem does the Hypertree construction solve?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.1494338512420654,
+      "tokens": 2990,
+      "correct": true
+    },
+    {
+      "id": "quiz5_q7",
+      "question": "What is the critical limitation for stateful hash-based signatures like LMS and XMSS?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.5187127590179443,
+      "tokens": 2252,
+      "correct": true
+    },
+    {
+      "id": "quiz5_q8",
+      "question": "How does SLH-DSA (SPHINCS+) eliminate the need for state management?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.607313871383667,
+      "tokens": 2152,
+      "correct": true
+    },
+    {
+      "id": "quiz6_q1",
+      "question": "To date, there is no polynomial-time algorithm that can approximate lattice problems to within polynomial factors.",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.022702932357788,
+      "tokens": 2668,
+      "correct": true
+    },
+    {
+      "id": "quiz6_q2",
+      "question": "Generally, which one is correct:",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        0
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 36.59373712539673,
+      "tokens": 4328,
+      "correct": false
+    },
+    {
+      "id": "quiz6_q3",
+      "question": "KYBER\u2019s security is based on Module-LWE problem.",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.69844388961792,
+      "tokens": 2795,
+      "correct": true
+    },
+    {
+      "id": "quiz6_q4",
+      "question": "Which one is incorrect:",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.2533650398254395,
+      "tokens": 3092,
+      "correct": true
+    },
+    {
+      "id": "quiz6_q5",
+      "question": "Which one is not a component of Dilithium?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 7.349839925765991,
+      "tokens": 2673,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q1",
+      "question": "What is the primary application that the BAF (Blind-Aggregate-Forward) scheme is designed for?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.4210550785064697,
+      "tokens": 2634,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q2",
+      "question": "What is the main advantage of BAF for the logger (signer) when compared to previous Public Key Cryptography (PKC)-based secure logging schemes like FssAgg?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.840937852859497,
+      "tokens": 3229,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q3",
+      "question": "What key property does BAF offer that most symmetric cryptography-based logging schemes lack?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.9376208782196045,
+      "tokens": 2863,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q4",
+      "question": "In the context of secure logging, what does the forward security property of BAF ensure?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.5417399406433105,
+      "tokens": 2650,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q5",
+      "question": "What is a major benefit of BAF\u2019s use of signature aggregation?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.8174049854278564,
+      "tokens": 2461,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q6",
+      "question": "What is the purpose of the FI-BAF (Fast-Immutable BAF) variant?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.1689441204071045,
+      "tokens": 3549,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q7",
+      "question": "According to the paper, BAF is formally proven to be secure against which specific attack that affects some other logging schemes?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.626818895339966,
+      "tokens": 3094,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q8",
+      "question": "How does the BAF key update (\u2018BAF.Upd\u2018) mechanism work to provide forward security?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.012411832809448,
+      "tokens": 2919,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q9",
+      "question": "What is the main limitation or trade-off of the BAF scheme, as mentioned in the paper?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        0
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 13.125108003616333,
+      "tokens": 4526,
+      "correct": false
+    },
+    {
+      "id": "quiz7_q10",
+      "question": "The BAF strategy is described as 'Blind-Aggregate-Forward'. The 'Blind' part of the strategy refers to:",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.9706361293792725,
+      "tokens": 3697,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q11",
+      "question": "In the BAF scheme, the final aggregate signature \u03c3\u2080,\u2097 is a tuple. What two components does it consist of?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 8.918026208877563,
+      "tokens": 4037,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q12",
+      "question": "What is the role of the master seeds generated during the \u2018BAF.Kg\u2018 (key generation) phase?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.449347972869873,
+      "tokens": 3286,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q13",
+      "question": "The paper states that BAF achieves 'immediate verification.' How is this accomplished?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.8080639839172363,
+      "tokens": 3053,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q14",
+      "question": "The security proofs for the BAF scheme are conducted in which theoretical model?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.7847869396209717,
+      "tokens": 3113,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q15",
+      "question": "What is a potential drawback of the 'all-or-nothing' property of BAF\u2019s aggregate signature, which the FI-BAF variant addresses?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.8564059734344482,
+      "tokens": 2802,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q16",
+      "question": "How does the \u2018BAF.Ver\u2018 (verification) algorithm recover the necessary random numbers r_j for checking the signature?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.85184907913208,
+      "tokens": 4351,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q17",
+      "question": "According to Table I in the paper, how does BAF\u2019s signature generation cost compare to Logcrypt\u2019s?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 6.322679042816162,
+      "tokens": 3005,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q18",
+      "question": "The security of BAF is proven by reducing a potential forgery to a solution for what hard problem?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.68882417678833,
+      "tokens": 2919,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q19",
+      "question": "How does FI-BAF achieve fine-grained verification while remaining secure against truncation?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.814892053604126,
+      "tokens": 3391,
+      "correct": true
+    },
+    {
+      "id": "quiz7_q20",
+      "question": "In the BAF threat model, when the adversary invokes the 'Break-in' oracle, what information do they receive?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 6.523569822311401,
+      "tokens": 3455,
+      "correct": true
+    },
+    {
+      "id": "quiz8_q1",
+      "question": "RSA Encryption is equal or has advantages over RSA Signature in terms of (mark all applies; if both schemes have the same property, mark it too)",
+      "multi_select": true,
+      "predicted": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "actual": [
+        0,
+        1,
+        4
+      ],
+      "score": 3.0,
+      "max_score": 3.0,
+      "time": 8.60047721862793,
+      "tokens": 3094,
+      "correct": true
+    },
+    {
+      "id": "quiz8_q2",
+      "question": "Probabilistic RSA signature relies on the following properties (mark all applies)",
+      "multi_select": true,
+      "predicted": [
+        1,
+        6
+      ],
+      "actual": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "score": 2.0,
+      "max_score": 4.0,
+      "time": 19.491023778915405,
+      "tokens": 4629,
+      "correct": false
+    },
+    {
+      "id": "quiz8_q3",
+      "question": "RSA Cryptosystem has merits over ECC counterparts for (mark all that applies)",
+      "multi_select": true,
+      "predicted": [
+        1,
+        2,
+        4
+      ],
+      "actual": [
+        1,
+        2,
+        4
+      ],
+      "score": 3.0,
+      "max_score": 3.0,
+      "time": 6.68145489692688,
+      "tokens": 3056,
+      "correct": true
+    },
+    {
+      "id": "quiz8_q4",
+      "question": "RSA cryptosystem is a trapdoor permutation",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.0721609592437744,
+      "tokens": 3130,
+      "correct": true
+    },
+    {
+      "id": "quiz8_q5",
+      "question": "RSA cryptosystem can offer (mark all that applies)",
+      "multi_select": true,
+      "predicted": [
+        0,
+        1
+      ],
+      "actual": [
+        0,
+        1,
+        4
+      ],
+      "score": 2.0,
+      "max_score": 3.0,
+      "time": 18.27622389793396,
+      "tokens": 3187,
+      "correct": false
+    },
+    {
+      "id": "quiz8_q6",
+      "question": "Which of the followings are NOT an essential part of all RSA cryptosystems (mark all that applies):",
+      "multi_select": true,
+      "predicted": [
+        1,
+        3,
+        5
+      ],
+      "actual": [
+        1,
+        5
+      ],
+      "score": 2.0,
+      "max_score": 2.0,
+      "time": 12.882255792617798,
+      "tokens": 3010,
+      "correct": true
+    },
+    {
+      "id": "quiz8_q7",
+      "question": "What is the biggest disadvantage of RSA against ECDLP-based schemes:",
+      "multi_select": false,
+      "predicted": [
+        4
+      ],
+      "actual": [
+        4
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.3405539989471436,
+      "tokens": 2694,
+      "correct": true
+    },
+    {
+      "id": "quiz8_q8",
+      "question": "Which of the following security properties can RSA offer but Schnorr and ElGamal cannot:",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 38.90325140953064,
+      "tokens": 4839,
+      "correct": true
+    },
+    {
+      "id": "quiz9_q1",
+      "question": "Which of the main parameters of TVPD-HORS (t, k, l), determines the signature size?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.1955950260162354,
+      "tokens": 2733,
+      "correct": true
+    },
+    {
+      "id": "quiz9_q2",
+      "question": "Which of the main parameters of TVPD-HORS (t, k, l), determines the private key size?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 7.211047887802124,
+      "tokens": 2831,
+      "correct": true
+    },
+    {
+      "id": "quiz9_q3",
+      "question": "We use an OHBF as OWF in TVPD-HORS. How many total calls to the underlying hash function of OHBF only is required for all the phases of key generation, signing, and verification in total?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 12.090593099594116,
+      "tokens": 3188,
+      "correct": true
+    },
+    {
+      "id": "quiz9_q4",
+      "question": "Reducing the OHBF bit array\u2019s length will increase the chance of forging a signature?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.7306950092315674,
+      "tokens": 2970,
+      "correct": true
+    },
+    {
+      "id": "quiz9_q5",
+      "question": "Compared to classical ECDSA and post-quantum SPHINCS+ (SLH-DSA), TVPD-HORS\u2019s signing is:",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.7645208835601807,
+      "tokens": 2623,
+      "correct": true
+    },
+    {
+      "id": "quiz9_q6",
+      "question": "Which algorithm(s) must be fast so our signature scheme can be used for real-time applications? (Consider we have a preprocessing step)",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 22.90947699546814,
+      "tokens": 4135,
+      "correct": true
+    },
+    {
+      "id": "quiz9_q7",
+      "question": "In terms of their computational aspects, Bloom-filters are most similar to:",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        2
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 1.7725231647491455,
+      "tokens": 2959,
+      "correct": false
+    },
+    {
+      "id": "quiz9_q8",
+      "question": "Per the presentation, given parameters, which security level of TVPD-HORS gives the best performance compared to standard SHA-256 based HORS?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        3
+      ],
+      "score": 0.0,
+      "max_score": 1.0,
+      "time": 4.983090162277222,
+      "tokens": 2519,
+      "correct": false
+    },
+    {
+      "id": "quiz9_q9",
+      "question": "Which of the following is the first operation performed by OHFB when called for item insertion:",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 4.853553056716919,
+      "tokens": 3110,
+      "correct": true
+    },
+    {
+      "id": "quiz10_q1",
+      "question": "What is the main purpose of a Forward-Secure Signature (FSGN)?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.227936029434204,
+      "tokens": 3929,
+      "correct": true
+    },
+    {
+      "id": "quiz10_q2",
+      "question": "Which type of attack motivates the need for forward-secure signatures?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.8608388900756836,
+      "tokens": 2893,
+      "correct": true
+    },
+    {
+      "id": "quiz10_q3",
+      "question": "The MMM scheme provides forward security with which main property?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.269179105758667,
+      "tokens": 3914,
+      "correct": true
+    },
+    {
+      "id": "quiz10_q4",
+      "question": "Which of the following is a building block used in MMM constructions?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 1.8840100765228271,
+      "tokens": 3547,
+      "correct": true
+    },
+    {
+      "id": "quiz10_q5",
+      "question": "What is the main advantage of MMM construction over Iterated Sum?",
+      "multi_select": false,
+      "predicted": [
+        2
+      ],
+      "actual": [
+        2
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 3.06465482711792,
+      "tokens": 3191,
+      "correct": true
+    },
+    {
+      "id": "quiz10_q6",
+      "question": "Which algorithm revisited Merkle tree traversal to improve storage efficiency, used in MMM?",
+      "multi_select": false,
+      "predicted": [
+        3
+      ],
+      "actual": [
+        3
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.4924020767211914,
+      "tokens": 2711,
+      "correct": true
+    },
+    {
+      "id": "quiz11_q1",
+      "question": "Increasing the size of the bitmap can help preventing bits from being discarded?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 5.621733903884888,
+      "tokens": 3026,
+      "correct": true
+    },
+    {
+      "id": "quiz11_q2",
+      "question": "To strengthen MUM-HORS against weak message attacks, both the random-pad and counter-based methods must be computed, regardless of which one yields distinct indices during the signing?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 8.954402923583984,
+      "tokens": 3569,
+      "correct": true
+    },
+    {
+      "id": "quiz11_q3",
+      "question": "We used the balls-in-bins problem to optimize which parameter of the MUM-HORS?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 5.81058406829834,
+      "tokens": 3255,
+      "correct": true
+    },
+    {
+      "id": "quiz11_q4",
+      "question": "Which of the main parameters of MUM-HORS (t, k, \u03ba, rt), determines the signature size?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.1973659992218018,
+      "tokens": 2856,
+      "correct": true
+    },
+    {
+      "id": "quiz11_q5",
+      "question": "Which of the main parameters of MUM-HORS (t, k, \u03ba, rt), determines the signer local storage size (bitmap)?",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 7.2646589279174805,
+      "tokens": 3050,
+      "correct": true
+    },
+    {
+      "id": "quiz11_q6",
+      "question": "The main goal of MUM-HORS was to be time valid?",
+      "multi_select": false,
+      "predicted": [
+        1
+      ],
+      "actual": [
+        1
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 2.8423988819122314,
+      "tokens": 2781,
+      "correct": true
+    },
+    {
+      "id": "quiz11_q7",
+      "question": "The hardware-supported covered in our lecture for hash-based signature focuses on improving (mark two most applicable):",
+      "multi_select": true,
+      "predicted": [
+        0,
+        3
+      ],
+      "actual": [
+        2,
+        3
+      ],
+      "score": 1.0,
+      "max_score": 2.0,
+      "time": 6.301364898681641,
+      "tokens": 3381,
+      "correct": false
+    },
+    {
+      "id": "quiz11_q8",
+      "question": "PUKO can handle multiple users via the following at the front:",
+      "multi_select": false,
+      "predicted": [
+        0
+      ],
+      "actual": [
+        0
+      ],
+      "score": 1.0,
+      "max_score": 1.0,
+      "time": 6.4602370262146,
+      "tokens": 2969,
+      "correct": true
+    }
+  ],
+  "current_progress": {
+    "questions_completed": 127,
+    "total_questions": 127,
+    "running_accuracy": 0.8913043478260869
+  },
+  "completed_at": "2025-11-25T04:15:38.459141",
+  "metrics": {
+    "total_score": 125.0,
+    "total_max_score": 138.0,
+    "accuracy": 0.9057971014492754,
+    "avg_time_per_question": 4.990187006672536,
+    "total_time": 633.7537498474121,
+    "total_tokens": 396383,
+    "questions_count": 127
+  }
+}
